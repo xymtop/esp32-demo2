@@ -1,0 +1,426 @@
+[17:49:10] >>> /tts  text=现在17点49分  from=192.168.137.101
+[17:49:10] <<< /tts  200 OK, ct=audio/mpeg, len=22176, head=fff388c4
+[17:49:10] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:49:10] "GET /tts?text=现在17点49分 HTTP/1.1" 200 -
+[17:49:20] >>> /tts  text=现在17点49分  from=192.168.137.101
+[17:49:20] <<< /tts  200 OK, ct=audio/mpeg, len=22176, head=fff388c4
+[17:49:20] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:49:20] "GET /tts?text=现在17点49分 HTTP/1.1" 200 -
+[17:49:30] >>> /tts  text=现在17点49分  from=192.168.137.101
+[17:49:30] <<< /tts  200 OK, ct=audio/mpeg, len=22176, head=fff388c4
+[17:49:30] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:49:31] "GET /tts?text=现在17点49分 HTTP/1.1" 200 -
+[17:49:40] >>> /tts  text=现在17点49分  from=192.168.137.101
+[17:49:41] <<< /tts  200 OK, ct=audio/mpeg, len=22176, head=fff388c4
+[17:49:41] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:49:41] "GET /tts?text=现在17点49分 HTTP/1.1" 200 -
+[17:49:50] >>> /tts  text=现在17点49分  from=192.168.137.101
+[17:49:50] <<< /tts  200 OK, ct=audio/mpeg, len=22176, head=fff388c4
+[17:49:50] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:49:50] "GET /tts?text=现在17点49分 HTTP/1.1" 200 -
+[17:50:00] >>> /tts  text=现在17点50分  from=192.168.137.101
+[17:50:00] <<< /tts  200 OK, ct=audio/mpeg, len=20736, head=fff388c4
+[17:50:00] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:50:00] "GET /tts?text=现在17点50分 HTTP/1.1" 200 -
+192.168.137.101 - - [16/May/2026 17:50:22] "GET /beep?freq=880&duration=300 HTTP/1.1" 200 -
+192.168.137.101 - - [16/May/2026 17:51:35] "GET /beep?freq=880&duration=300 HTTP/1.1" 200 -
+[17:51:40] >>> /tts  text=现在17点51分  from=192.168.137.101
+[17:51:41] <<< /tts  200 OK, ct=audio/mpeg, len=22176, head=fff388c4
+[17:51:41] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:51:41] "GET /tts?text=现在17点51分 HTTP/1.1" 200 -
+[17:52:20] >>> /tts  text=现在17点52分  from=192.168.137.101
+[17:52:21] <<< /tts  200 OK, ct=audio/mpeg, len=22176, head=fff388c4
+[17:52:21] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:52:21] "GET /tts?text=现在17点52分 HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Restarting with stat
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Restarting with stat
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Debugger is active!
+ * Debugger is active!
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger PIN: 138-573-570
+ * Debugger PIN: 138-573-570
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Restarting with stat
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Restarting with stat
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger PIN: 138-573-570
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+[17:53:27] <<< /beep  200, freq=880, dur=300, rate=16000, len=9644
+127.0.0.1 - - [16/May/2026 17:53:27] "GET /beep?freq=880&duration=300 HTTP/1.1" 200 -
+[17:53:41] >>> /tts  text=现在17点53分  from=192.168.137.101
+[17:53:42] <<< /tts  200 OK, ct=audio/mpeg, len=22464, head=fff388c4
+[17:53:42] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:53:42] "GET /tts?text=现在17点53分 HTTP/1.1" 200 -
+[17:54:00] >>> /tts  text=现在17点54分  from=192.168.137.101
+[17:54:01] <<< /tts  200 OK, ct=audio/mpeg, len=22176, head=fff388c4
+[17:54:01] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:54:01] "GET /tts?text=现在17点54分 HTTP/1.1" 200 -
+[17:54:40] >>> /tts  text=现在17点54分  from=192.168.137.101
+[17:54:41] <<< /tts  200 OK, ct=audio/mpeg, len=22176, head=fff388c4
+[17:54:41] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:54:41] "GET /tts?text=现在17点54分 HTTP/1.1" 200 -
+[17:55:00] >>> /tts  text=现在17点55分  from=192.168.137.101
+[17:55:01] <<< /tts  200 OK, ct=audio/mpeg, len=22464, head=fff388c4
+[17:55:01] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:55:01] "GET /tts?text=现在17点55分 HTTP/1.1" 200 -
+[17:55:20] >>> /tts  text=现在17点55分  from=192.168.137.101
+[17:55:21] <<< /tts  200 OK, ct=audio/mpeg, len=22464, head=fff388c4
+[17:55:21] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:55:21] "GET /tts?text=现在17点55分 HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Restarting with stat
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Restarting with stat
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger is active!
+-570
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger PIN: 138-573-570
+[17:55:40] >>> /tts  text=现在17点55分  from=192.168.137.101
+[17:55:41] <<< /beep  200, freq=880, dur=300, rate=44100, len=26504
+127.0.0.1 - - [16/May/2026 17:55:41] "GET /beep?freq=880&duration=300 HTTP/1.1" 200 -
+[17:55:41] <<< /tts  200 OK, ct=audio/mpeg, len=22464, head=fff388c4
+[17:55:41] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:55:41] "GET /tts?text=现在17点55分 HTTP/1.1" 200 -
+[17:56:41] >>> /tts  text=现在17点56分  from=192.168.137.101
+[17:56:41] <<< /tts  200 OK, ct=audio/mpeg, len=22176, head=fff388c4
+[17:56:41] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:56:41] "GET /tts?text=现在17点56分 HTTP/1.1" 200 -
+[17:57:00] >>> /tts  text=现在17点57分  from=192.168.137.101
+[17:57:01] <<< /tts  200 OK, ct=audio/mpeg, len=22176, head=fff388c4
+[17:57:01] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:57:01] "GET /tts?text=现在17点57分 HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Restarting with stat
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Restarting with stat
+ * Restarting with stat
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+[17:57:20] >>> /tts  text=现在17点57分  from=192.168.137.101
+[17:57:21] <<< /tts  200 OK, ct=audio/mpeg, len=22176, head=fff388c4
+[17:57:21] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:57:21] "GET /tts?text=现在17点57分 HTTP/1.1" 200 -
+[17:57:40] >>> /tts  text=现在17点57分  from=192.168.137.101
+[17:57:41] <<< /tts  200 OK, ct=audio/mpeg, len=22176, head=fff388c4
+[17:57:41] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:57:41] "GET /tts?text=现在17点57分 HTTP/1.1" 200 -
+[17:58:00] >>> /tts  text=现在17点58分  from=192.168.137.101
+[17:58:01] <<< /tts  200 OK, ct=audio/mpeg, len=22176, head=fff388c4
+[17:58:01] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:58:01] "GET /tts?text=现在17点58分 HTTP/1.1" 200 -
+[17:58:20] >>> /tts  text=现在17点58分  from=192.168.137.101
+[17:58:21] <<< /tts  200 OK, ct=audio/mpeg, len=22176, head=fff388c4
+[17:58:21] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:58:21] "GET /tts?text=现在17点58分 HTTP/1.1" 200 -
+[17:59:00] >>> /tts  text=现在17点59分  from=192.168.137.101
+[17:59:01] <<< /tts  200 OK, ct=audio/mpeg, len=22752, head=fff388c4
+[17:59:01] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:59:01] "GET /tts?text=现在17点59分 HTTP/1.1" 200 -
+[17:59:20] >>> /tts  text=现在17点59分  from=192.168.137.101
+[17:59:22] <<< /tts  200 OK, ct=audio/mpeg, len=22752, head=fff388c4
+[17:59:22] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 17:59:22] "GET /tts?text=现在17点59分 HTTP/1.1" 200 -
+[18:00:00] >>> /tts  text=现在18点0分  from=192.168.137.101
+[18:00:02] <<< /tts  200 OK, ct=audio/mpeg, len=18432, head=fff388c4
+[18:00:02] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:00:02] "GET /tts?text=现在18点0分 HTTP/1.1" 200 -
+[18:00:20] >>> /tts  text=现在18点0分  from=192.168.137.101
+[18:00:20] <<< /tts  200 OK, ct=audio/mpeg, len=18432, head=fff388c4
+[18:00:20] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:00:20] "GET /tts?text=现在18点0分 HTTP/1.1" 200 -
+[18:00:40] >>> /tts  text=现在18点0分  from=192.168.137.101
+[18:00:41] <<< /tts  200 OK, ct=audio/mpeg, len=18432, head=fff388c4
+[18:00:41] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:00:41] "GET /tts?text=现在18点0分 HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Restarting with stat
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Restarting with stat
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger PIN: 138-573-570
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Restarting with stat
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Restarting with stat
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+[18:01:41] >>> /tts  text=现在18点1分  from=192.168.137.101
+[18:01:41] <<< /tts  200 OK, ct=audio/mpeg, len=18432, head=fff388c4
+[18:01:41] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:01:41] "GET /tts?text=现在18点1分 HTTP/1.1" 200 -
+[18:02:00] >>> /tts  text=现在18点2分  from=192.168.137.101
+[18:02:01] <<< /tts  200 OK, ct=audio/mpeg, len=18720, head=fff388c4
+[18:02:01] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:02:01] "GET /tts?text=现在18点2分 HTTP/1.1" 200 -
+[18:02:20] >>> /tts  text=现在18点2分  from=192.168.137.101
+[18:02:21] <<< /tts  200 OK, ct=audio/mpeg, len=18720, head=fff388c4
+[18:02:21] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:02:21] "GET /tts?text=现在18点2分 HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Restarting with stat
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Detected change in 'C:\\Users\\xymto\\Desktop\\codes\\arduino\\demo2\\demo2\\tts_proxy.py', reloading
+ * Restarting with stat
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger is active!
+ * Debugger is active!
+ * Debugger PIN: 138-573-570
+ * Debugger PIN: 138-573-570
+[18:02:40] >>> /tts  text=现在18点2分  from=192.168.137.101
+[18:02:41] <<< /tts  200 OK, ct=audio/mpeg, len=18720, head=fff388c4
+[18:02:41] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:02:41] "GET /tts?text=现在18点2分 HTTP/1.1" 200 -
+[18:03:00] >>> /tts  text=现在18点3分  from=192.168.137.101
+[18:03:01] <<< /tts  200 OK, ct=audio/mpeg, len=18720, head=fff388c4
+[18:03:01] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:03:01] "GET /tts?text=现在18点3分 HTTP/1.1" 200 -
+[18:03:20] >>> /tts  text=现在18点3分  from=192.168.137.101
+[18:03:21] <<< /tts  200 OK, ct=audio/mpeg, len=18720, head=fff388c4
+[18:03:21] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:03:21] "GET /tts?text=现在18点3分 HTTP/1.1" 200 -
+[18:04:01] >>> /tts  text=现在18点4分  from=192.168.137.101
+[18:04:02] <<< /tts  200 OK, ct=audio/mpeg, len=18432, head=fff388c4
+[18:04:02] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:04:02] "GET /tts?text=现在18点4分 HTTP/1.1" 200 -
+[18:04:20] >>> /tts  text=现在18点4分  from=192.168.137.101
+[18:04:21] <<< /tts  200 OK, ct=audio/mpeg, len=18432, head=fff388c4
+[18:04:21] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:04:21] "GET /tts?text=现在18点4分 HTTP/1.1" 200 -
+[18:05:04] <<< /beep  200, freq=880, dur=300, rate=16000, len=9644
+192.168.137.101 - - [16/May/2026 18:05:04] "GET /beep?freq=880&duration=300 HTTP/1.1" 200 -
+[18:05:28] <<< /beep  200, freq=880, dur=300, rate=16000, len=9644
+192.168.137.101 - - [16/May/2026 18:05:28] "GET /beep?freq=880&duration=300 HTTP/1.1" 200 -
+[18:05:50] >>> /tts  text=现在18点5分  from=192.168.137.101
+[18:05:50] <<< /tts  200 OK, ct=audio/mpeg, len=18720, head=fff388c4
+[18:05:50] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:05:50] "GET /tts?text=现在18点5分 HTTP/1.1" 200 -
+[18:06:31] <<< /beep  200, freq=880, dur=300, rate=16000, len=9644
+192.168.137.101 - - [16/May/2026 18:06:31] "GET /beep?freq=880&duration=300 HTTP/1.1" 200 -
+[18:06:50] >>> /tts  text=现在18点6分  from=192.168.137.101
+[18:06:50] <<< /tts  200 OK, ct=audio/mpeg, len=18432, head=fff388c4
+[18:06:50] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:06:50] "GET /tts?text=现在18点6分 HTTP/1.1" 200 -
+[18:07:10] >>> /tts  text=现在18点7分  from=192.168.137.101
+[18:07:10] <<< /tts  200 OK, ct=audio/mpeg, len=18720, head=fff388c4
+[18:07:10] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:07:10] "GET /tts?text=现在18点7分 HTTP/1.1" 200 -
+[18:07:51] <<< /beep  200, freq=880, dur=300, rate=16000, len=9644
+192.168.137.101 - - [16/May/2026 18:07:51] "GET /beep?freq=880&duration=300 HTTP/1.1" 200 -
+[18:08:03] >>> /tts  text=现在18点8分  from=192.168.137.101
+[18:08:04] <<< /tts  200 OK, ct=audio/mpeg, len=18432, head=fff388c4
+[18:08:04] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:08:04] "GET /tts?text=现在18点8分 HTTP/1.1" 200 -
+[18:08:23] >>> /tts  text=现在18点8分  from=192.168.137.101
+[18:08:23] <<< /tts  200 OK, ct=audio/mpeg, len=18432, head=fff388c4
+[18:08:23] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:08:23] "GET /tts?text=现在18点8分 HTTP/1.1" 200 -
+[18:09:03] >>> /tts  text=现在18点9分  from=192.168.137.101
+[18:09:04] <<< /tts  200 OK, ct=audio/mpeg, len=18720, head=fff388c4
+[18:09:04] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:09:04] "GET /tts?text=现在18点9分 HTTP/1.1" 200 -
+[18:09:43] >>> /tts  text=现在18点9分  from=192.168.137.101
+[18:09:43] <<< /tts  200 OK, ct=audio/mpeg, len=18720, head=fff388c4
+[18:09:43] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:09:43] "GET /tts?text=现在18点9分 HTTP/1.1" 200 -
+[18:10:03] >>> /tts  text=现在18点10分  from=192.168.137.101
+[18:10:04] <<< /tts  200 OK, ct=audio/mpeg, len=18720, head=fff388c4
+[18:10:04] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:10:04] "GET /tts?text=现在18点10分 HTTP/1.1" 200 -
+[18:10:23] >>> /tts  text=现在18点10分  from=192.168.137.101
+[18:10:23] <<< /tts  status=503
+192.168.137.101 - - [16/May/2026 18:10:23] "[35m[1mGET /tts?text=现在18点10分 HTTP/1.1[0m" 500 -
+[18:10:43] >>> /tts  text=现在18点10分  from=192.168.137.101
+[18:10:43] <<< /tts  200 OK, ct=audio/mpeg, len=18720, head=fff388c4
+[18:10:43] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:10:43] "GET /tts?text=现在18点10分 HTTP/1.1" 200 -
+[18:11:03] >>> /tts  text=现在18点11分  from=192.168.137.101
+[18:11:03] <<< /tts  200 OK, ct=audio/mpeg, len=20448, head=fff388c4
+[18:11:03] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:11:03] "GET /tts?text=现在18点11分 HTTP/1.1" 200 -
+[18:11:43] >>> /tts  text=现在18点11分  from=192.168.137.101
+[18:11:43] <<< /tts  200 OK, ct=audio/mpeg, len=20448, head=fff388c4
+[18:11:43] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:11:43] "GET /tts?text=现在18点11分 HTTP/1.1" 200 -
+[18:12:03] >>> /tts  text=现在18点12分  from=192.168.137.101
+[18:12:04] <<< /tts  200 OK, ct=audio/mpeg, len=20448, head=fff388c4
+[18:12:04] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:12:04] "GET /tts?text=现在18点12分 HTTP/1.1" 200 -
+[18:13:03] >>> /tts  text=现在18点13分  from=192.168.137.101
+[18:13:03] <<< /tts  200 OK, ct=audio/mpeg, len=20448, head=fff388c4
+[18:13:03] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:13:03] "GET /tts?text=现在18点13分 HTTP/1.1" 200 -
+[18:13:23] >>> /tts  text=现在18点13分  from=192.168.137.101
+[18:13:23] <<< /tts  200 OK, ct=audio/mpeg, len=20448, head=fff388c4
+[18:13:23] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:13:23] "GET /tts?text=现在18点13分 HTTP/1.1" 200 -
+[18:13:43] >>> /tts  text=现在18点13分  from=192.168.137.101
+[18:13:43] <<< /tts  200 OK, ct=audio/mpeg, len=20448, head=fff388c4
+[18:13:43] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:13:43] "GET /tts?text=现在18点13分 HTTP/1.1" 200 -
+[18:14:03] >>> /tts  text=现在18点14分  from=192.168.137.101
+[18:14:03] <<< /tts  200 OK, ct=audio/mpeg, len=20448, head=fff388c4
+[18:14:03] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:14:03] "GET /tts?text=现在18点14分 HTTP/1.1" 200 -
+[18:14:43] >>> /tts  text=现在18点14分  from=192.168.137.101
+[18:14:44] <<< /tts  200 OK, ct=audio/mpeg, len=20448, head=fff388c4
+[18:14:44] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:14:44] "GET /tts?text=现在18点14分 HTTP/1.1" 200 -
+[18:15:03] >>> /tts  text=现在18点15分  from=192.168.137.101
+[18:15:03] <<< /tts  200 OK, ct=audio/mpeg, len=20736, head=fff388c4
+[18:15:03] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:15:03] "GET /tts?text=现在18点15分 HTTP/1.1" 200 -
+[18:15:43] >>> /tts  text=现在18点15分  from=192.168.137.101
+[18:15:44] <<< /tts  200 OK, ct=audio/mpeg, len=20736, head=fff388c4
+[18:15:44] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:15:44] "GET /tts?text=现在18点15分 HTTP/1.1" 200 -
+[18:16:23] >>> /tts  text=现在18点16分  from=192.168.137.101
+[18:16:23] <<< /tts  200 OK, ct=audio/mpeg, len=20448, head=fff388c4
+[18:16:23] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:16:23] "GET /tts?text=现在18点16分 HTTP/1.1" 200 -
+[18:17:03] >>> /tts  text=现在18点17分  from=192.168.137.101
+[18:17:05] <<< /tts  200 OK, ct=audio/mpeg, len=20448, head=fff388c4
+[18:17:05] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:17:05] "GET /tts?text=现在18点17分 HTTP/1.1" 200 -
+[18:17:43] >>> /tts  text=现在18点17分  from=192.168.137.101
+[18:17:44] <<< /tts  200 OK, ct=audio/mpeg, len=20448, head=fff388c4
+[18:17:44] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:17:44] "GET /tts?text=现在18点17分 HTTP/1.1" 200 -
+[18:19:03] >>> /tts  text=现在18点19分  from=192.168.137.101
+[18:19:04] <<< /tts  200 OK, ct=audio/mpeg, len=20736, head=fff388c4
+[18:19:04] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:19:04] "GET /tts?text=现在18点19分 HTTP/1.1" 200 -
+[18:20:03] >>> /tts  text=现在18点20分  from=192.168.137.101
+[18:20:04] <<< /tts  200 OK, ct=audio/mpeg, len=20448, head=fff388c4
+[18:20:04] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:20:04] "GET /tts?text=现在18点20分 HTTP/1.1" 200 -
+[18:20:23] >>> /tts  text=现在18点20分  from=192.168.137.101
+[18:20:23] <<< /tts  200 OK, ct=audio/mpeg, len=20448, head=fff388c4
+[18:20:23] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:20:23] "GET /tts?text=现在18点20分 HTTP/1.1" 200 -
+[18:21:04] >>> /tts  text=现在18点21分  from=192.168.137.101
+[18:21:04] <<< /tts  200 OK, ct=audio/mpeg, len=21888, head=fff388c4
+[18:21:04] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:21:04] "GET /tts?text=现在18点21分 HTTP/1.1" 200 -
+[18:21:23] >>> /tts  text=现在18点21分  from=192.168.137.101
+[18:21:24] <<< /tts  200 OK, ct=audio/mpeg, len=21888, head=fff388c4
+[18:21:24] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:21:24] "GET /tts?text=现在18点21分 HTTP/1.1" 200 -
+[18:22:03] >>> /tts  text=现在18点22分  from=192.168.137.101
+[18:22:05] <<< /tts  200 OK, ct=audio/mpeg, len=21888, head=fff388c4
+[18:22:05] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:22:05] "GET /tts?text=现在18点22分 HTTP/1.1" 200 -
+[18:22:23] >>> /tts  text=现在18点22分  from=192.168.137.101
+[18:22:24] <<< /tts  200 OK, ct=audio/mpeg, len=21888, head=fff388c4
+[18:22:24] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:22:24] "GET /tts?text=现在18点22分 HTTP/1.1" 200 -
+[18:22:59] <<< /beep  200, freq=880, dur=300, rate=16000, len=9644
+192.168.137.101 - - [16/May/2026 18:22:59] "GET /beep?freq=880&duration=300 HTTP/1.1" 200 -
+[18:23:01] >>> /tts  text=现在18点23分  from=192.168.137.101
+[18:23:01] <<< /tts  200 OK, ct=audio/mpeg, len=22176, head=fff388c4
+[18:23:01] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:23:01] "GET /tts?text=现在18点23分 HTTP/1.1" 200 -
+[18:23:20] >>> /tts  text=现在18点23分  from=192.168.137.101
+[18:23:21] <<< /tts  200 OK, ct=audio/mpeg, len=22176, head=fff388c4
+[18:23:21] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:23:21] "GET /tts?text=现在18点23分 HTTP/1.1" 200 -
+[18:23:40] >>> /tts  text=现在18点23分  from=192.168.137.101
+[18:23:41] <<< /tts  200 OK, ct=audio/mpeg, len=22176, head=fff388c4
+[18:23:41] <<< /tts  body-start=fff388c400000000
+192.168.137.101 - - [16/May/2026 18:23:41] "GET /tts?text=现在18点23分 HTTP/1.1" 200 -
