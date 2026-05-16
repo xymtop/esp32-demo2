@@ -192,6 +192,74 @@ void audio_error(const char *info) {
 
 ---
 
+---
+
+## 录音笔
+
+将 ESP32 + I2S 麦克风变成网络录音笔，录音按小时自动分片保存在电脑端。
+
+### 接线
+
+与上面的麦克风接线完全相同（复用同一个 I2S 麦克风）：
+
+| 麦克风 | ESP32 |
+|--------|-------|
+| VDD | 3.3V |
+| GND | GND |
+| SCK | GPIO32 |
+| WS | GPIO33 |
+| SD | GPIO34 |
+| UR/L/R | GND |
+
+### Python 服务器
+
+```bash
+uv run --with flask python recorder_server.py
+```
+
+服务器运行后监听 `http://0.0.0.0:5001`，录音文件保存在 `recordings/` 目录，每小时一个 `.wav` 文件。
+
+### ESP32 固件
+
+在 Arduino IDE 中打开 `recorder.ino`，修改顶部的 `rec_host` 为运行 `recorder_server.py` 的电脑 IP：
+
+```cpp
+const char* rec_host = "192.168.137.1";  // 改为电脑 IP
+const int   rec_port = 5001;
+```
+
+然后上传到 ESP32。
+
+### 使用方法
+
+1. 启动 `recorder_server.py`
+2. 上传 `recorder.ino` 到 ESP32
+3. 按一下 ESP32 的 **BOOT 按键（GPIO0）** 开始录音
+4. 屏幕显示红色闪烁圆点表示正在录音
+5. 再次按 BOOT 按键停止录音
+6. 录音结束后，WAV 文件自动保存在 `recordings/` 目录，文件名格式：`YYYY-MM-DD_HH.wav`
+
+### 接口说明
+
+| 接口 | 说明 |
+|------|------|
+| `GET /record?cmd=start` | 开启录音 |
+| `POST /record` | 上传音频帧（自动追加到当前小时文件） |
+| `GET /record?cmd=stop` | 停止录音 |
+| `GET /recordings` | 列出所有录音文件 |
+| `GET /download/<file>` | 下载指定录音文件 |
+
+### 音频参数
+
+| 参数 | 值 |
+|------|----|
+| 采样率 | 8000 Hz |
+| 位深 | 16-bit |
+| 声道 | Mono |
+| 每帧大小 | 4096 bytes（约 512ms 音频）|
+
+---
+
 ## 运行
 
 1. 启动 Python TTS 服务器：`uv run --with flask --with requests python tts_server.py`
