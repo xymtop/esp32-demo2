@@ -2,6 +2,7 @@
 #include <TFT_eSPI.h>
 #include <time.h>
 #include <Audio.h>
+#include <WebServer.h>
 
 const char* ssid     = "xymtop";
 const char* password = "12345678";
@@ -11,6 +12,7 @@ const int   tts_port = 5000;
 
 TFT_eSPI tft = TFT_eSPI();
 Audio    audio;
+WebServer server(80);
 
 // ── 颜色 ──────────────────────────────────────────
 #define C_BG       0x0820
@@ -182,6 +184,130 @@ void checkWiFi() {
   }
 }
 
+// ── Web 控制页面 ──────────────────────────────────
+int currentVolume = 40;
+
+const char HTML_PAGE[] PROGMEM = R"=====(
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ESP32 音量控制</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+       background:#0a0e27;color:#e0e6ff;min-height:100vh;
+       display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .card{background:#131b47;border-radius:20px;padding:36px 40px;
+        width:360px;box-shadow:0 8px 32px rgba(0,0,0,.5);
+        border:1px solid #2a3a7a}
+  h1{font-size:1.4rem;margin-bottom:8px;color:#f5c842}
+  .ip{font-size:.8rem;color:#7a8cbb;margin-bottom:28px}
+  .vol-wrap{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+  .vol-num{font-size:3rem;font-weight:700;color:#4ff;min-width:80px;text-align:center}
+  .vol-unit{font-size:1.1rem;color:#7a8cbb}
+  input[type=range]{-webkit-appearance:none;width:100%;height:6px;
+    background:#2a3a7a;border-radius:3px;outline:none;margin-bottom:20px}
+  input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;
+    width:24px;height:24px;background:#4ff;border-radius:50%;cursor:pointer;box-shadow:0 0 10px #4ff}
+  .preset-row{display:flex;gap:10px;flex-wrap:wrap}
+  button{background:#1e2a5a;color:#e0e6ff;border:1px solid #3a4a8a;
+         border-radius:10px;padding:8px 16px;cursor:pointer;font-size:.95rem;
+         transition:background .2s,color .2s}
+  button:hover{background:#4ff;color:#0a0e27}
+  button:active{transform:scale(.96)}
+  .divider{height:1px;background:#2a3a7a;margin:20px 0}
+  .btn-test{background:#f5c842;color:#0a0e27;border-color:#f5c842;font-weight:600}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>ESP32 音量控制</h1>
+  <div class="ip" id="ipAddr">IP: --</div>
+  <div class="vol-wrap">
+    <div class="vol-num" id="volNum">40</div>
+    <div class="vol-unit">/ 100</div>
+  </div>
+  <input type="range" id="volSlider" min="0" max="100" value="40">
+  <div class="preset-row">
+    <button onclick="setVol(0)">静音</button>
+    <button onclick="setVol(20)">20</button>
+    <button onclick="setVol(50)">50</button>
+    <button onclick="setVol(80)">80</button>
+    <button onclick="setVol(100)">100</button>
+  </div>
+  <div class="divider"></div>
+  <button class="btn-test" onclick="testBeep()">播放测试音</button>
+</div>
+<script>
+let vol = 40;
+const slider = document.getElementById('volSlider');
+const volNum = document.getElementById('volNum');
+document.getElementById('ipAddr').textContent = 'IP: ' + location.hostname;
+
+fetch('/volume').then(r=>r.json()).then(d=>{
+  vol = d.volume;
+  slider.value = vol;
+  volNum.textContent = vol;
+});
+
+slider.addEventListener('input', e => {
+  vol = +e.target.value;
+  volNum.textContent = vol;
+  fetch('/volume?n=' + vol).then(r=>r.json()).then(d=>{
+    volNum.textContent = d.volume;
+    slider.value = d.volume;
+  });
+});
+
+function setVol(v) {
+  vol = v;
+  slider.value = v;
+  volNum.textContent = v;
+  fetch('/volume?n=' + v).then(r=>r.json()).then(d=>{
+    volNum.textContent = d.volume;
+    slider.value = d.volume;
+  });
+}
+
+function testBeep() {
+  fetch('/beep?freq=440&duration=500');
+}
+</script>
+</body>
+</html>
+)=====";
+
+void handleRoot() {
+  server.send_P(200, "text/html; charset=utf-8", HTML_PAGE);
+}
+
+void handleVolume() {
+  if (server.hasArg("n")) {
+    int v = server.arg("n").toInt();
+    v = constrain(v, 0, 100);
+    currentVolume = v;
+    audio.setVolume(v);
+    Serial.printf("[HTTP] volume set to %d\n", v);
+  }
+  char buf[32];
+  sprintf(buf, "{\"volume\":%d}", currentVolume);
+  server.send(200, "application/json", buf);
+}
+
+void handleBeep() {
+  int freq = server.hasArg("freq") ? server.arg("freq").toInt() : 440;
+  int duration = server.hasArg("duration") ? server.arg("duration").toInt() : 500;
+  freq = constrain(freq, 100, 8000);
+  duration = constrain(duration, 50, 5000);
+  Serial.printf("[HTTP] beep freq=%d dur=%dms\n", freq, duration);
+  char url[128];
+  sprintf(url, "http://%s:%d/beep?freq=%d&duration=%d", tts_host, tts_port, freq, duration);
+  audio.connecttohost(url);
+  server.send(200, "text/plain", "ok");
+}
+
 // ── setup / loop ──────────────────────────────────
 void setup() {
   Serial.begin(115200);
@@ -237,8 +363,16 @@ void setup() {
   // ── I2S 音频初始化 ──
   Serial.println("[AUDIO] init I2S...");
   audio.setPinout(26, 25, 22);
-  audio.setVolume(40);
-  Serial.println("[AUDIO] volume=40");
+  audio.setVolume(currentVolume);
+  Serial.printf("[AUDIO] volume=%d\n", currentVolume);
+
+  // ── 启动 Web 服务器 ──
+  server.on("/", handleRoot);
+  server.on("/volume", handleVolume);
+  server.on("/beep", handleBeep);
+  server.begin();
+  Serial.print("[HTTP] server started at http://");
+  Serial.println(WiFi.localIP());
 
   // ── 启动时先测试 beep ──
   Serial.println("[AUDIO] test beep...");
@@ -276,6 +410,7 @@ void loop() {
   }
 
   audio.loop();
+  server.handleClient();
   delay(10);
 }
 
